@@ -73,6 +73,9 @@
     "m": "ncu -u && npm install && npm update",
     "test": "node --test"
   },
+  "allowScripts": {
+    "unrs-resolver@1.12.2": true
+  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.15.0",
@@ -82,8 +85,5 @@
   },
   "engines": {
     "node": ">=22.12.0"
-  },
-  "allowScripts": {
-    "unrs-resolver@1.12.2": true
   }
 }
